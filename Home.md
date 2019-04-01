@@ -7,7 +7,7 @@
  - [시점 판단](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%8B%9C%EC%A0%90-%ED%8C%90%EB%8B%A8)
      - 가격
      - 기술 지표
- - 푸시 알림
+ - [푸시 알림](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%ED%91%B8%EC%8B%9C-%EC%95%8C%EB%A6%BC)
 
 # API
  - 감시할 주식 풀 수정
