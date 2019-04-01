@@ -4,7 +4,7 @@
 # 주요 기능
  - [주식 가격 감시](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%A3%BC%EC%8B%9D-%EA%B0%80%EA%B2%A9-%EA%B0%90%EC%8B%9C)
      - 주식 가격 수집 크롤러
- - 시점 판단
+ - [시점 판단](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%8B%9C%EC%A0%90-%ED%8C%90%EB%8B%A8)
      - 가격
      - 기술 지표
  - 푸시 알림
