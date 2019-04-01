@@ -2,7 +2,7 @@
 주식 가격을 지켜보다가 적정 시점이 되면 푸시알림을 보낸다
 
 # 주요 기능
- - 주식 가격 감시
+ - [주식 가격 감시](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%A3%BC%EC%8B%9D-%EA%B0%80%EA%B2%A9-%EA%B0%90%EC%8B%9C)
      - 주식 가격 수집 크롤러
  - 시점 판단
      - 가격
