@@ -8,6 +8,9 @@
      - 가격
      - 기술 지표
  - [푸시 알림](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%ED%91%B8%EC%8B%9C-%EC%95%8C%EB%A6%BC)
+ - 유저별 커스터마이징
+     - 유저별로 감시할 종목을 선정할 수 있다
+     - 유저별로 감시할 종목의 시점 판단 기준을 직접 설정할 수 있다
 
 # API
  - 감시할 주식 풀 수정
