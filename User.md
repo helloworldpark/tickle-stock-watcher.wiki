@@ -1,5 +1,5 @@
 # 필드
- - ```userid```: int
+ - ```userid```: ```int```
  - ```name```: ```string```
  - ```token_line```: ```string```
  - ```token_kakao```: ```string```
