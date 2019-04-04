@@ -1,8 +1,8 @@
 # 필드
- - ```stockid```: string
- - ```timestamp```: long
- - ```open```: int
- - ```close```: int
- - ```high```: int
- - ```low```: int
- - ```volume```: double
+ - ```Stockid```: string
+ - ```Timestamp```: long
+ - ```Open```: int
+ - ```Close```: int
+ - ```High```: int
+ - ```Low```: int
+ - ```Volume```: double
