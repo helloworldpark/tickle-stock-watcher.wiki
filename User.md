@@ -1,7 +1,7 @@
 # 필드
- - ```userid```: ```int```
- - ```name```: ```string```
- - ```token_line```: ```string```
- - ```token_kakao```: ```string```
- - ```token_telegram```: ```string```
- - ```superuser```: ```bool```
+ - ```Userid```: ```int```
+ - ```Name```: ```string```
+ - ```Token_line```: ```string```
+ - ```Token_kakao```: ```string```
+ - ```Token_telegram```: ```string```
+ - ```Superuser```: ```bool```
