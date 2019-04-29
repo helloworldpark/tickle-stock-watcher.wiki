@@ -1,7 +1,3 @@
 # 필드
- - ```Userid```: ```int```
- - ```Name```: ```string```
- - ```Token_line```: ```string```
- - ```Token_kakao```: ```string```
- - ```Token_telegram```: ```string```
+ - ```UserID```: ```int64```, 텔레그램 유저 고유 ID
  - ```Superuser```: ```bool```
