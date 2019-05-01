@@ -18,10 +18,12 @@
      - 해당 <종목번호>의 종목을 감시하고, <전략>이 만족되면 푸시 알림을 보낸다
      - <**종목번호**>로만 가능
      - <전략>의 예시: ```macd(26, 9, 6) > 0```
+     - 작성 방식은 [여기](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%A7%80%EC%9B%90%EB%90%98%EB%8A%94-%EA%B8%B0%EC%88%A0%EC%A7%80%ED%91%9C)
  - ```sell``` <종목번호> <전략>
      - 해당 <종목번호>의 종목을 감시하고, <전략>이 만족되면 푸시 알림을 보낸다
      - <**종목번호**>로만 가능
      - <전략>의 예시: ```Price() < 40000```
+     - 작성 방식은 [여기](https://github.com/helloworldpark/tickle-stock-watcher/wiki/%EC%A7%80%EC%9B%90%EB%90%98%EB%8A%94-%EA%B8%B0%EC%88%A0%EC%A7%80%ED%91%9C)
  - ```strategy```
      - 유저가 등록한 전략들을 보여준다
      - 삭제된 것들은 보여주지 않는다
